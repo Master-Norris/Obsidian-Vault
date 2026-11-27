@@ -25,16 +25,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NWG/Ideales Gas(gesetz).md",
+                "file": "Uebersicht_Frequenzumrichter_TAP2.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ideales Gas(gesetz)"
+              "title": "Uebersicht_Frequenzumrichter_TAP2"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -211,10 +210,11 @@
       "obsidian-spaced-repetition:Lernkarten wiederholen": false
     }
   },
-  "active": "7f7f1177be8446b2",
+  "active": "773a42d273040823",
   "lastOpenFiles": [
-    "NWG/2. Gesetz von Gay-Lussac.md",
+    "Uebersicht_Frequenzumrichter_TAP2.md",
     "NWG/Ideales Gas(gesetz).md",
+    "NWG/2. Gesetz von Gay-Lussac.md",
     "NWG/Zustandsänderungen von Gasen.md",
     "NWG/Gesetz von Gay-Lussac.md",
     "NWG/Boyle-Marriott'sche Gesetz.md",
@@ -240,7 +240,6 @@
     "Karteikarten WiSo/11_Europa-Weltwirtschaft.md",
     "Karteikarten WiSo/12_Digitalisierung-Strukturwandel-Nachhaltigkeit.md",
     "Karteikarten WiSo/00_Übersicht Karteikarten WiSo TAP2.md",
-    "Karteikarten WiSo/06_Sozialversicherung-Grundsicherung.md",
     "GET III"
   ]
 }
